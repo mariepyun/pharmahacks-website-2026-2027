@@ -17,7 +17,7 @@ export default class HomeSponsors extends React.Component {
           </div>
 
           <div className="new-sponsors-section">
-            <div className="year-titles">Current Sponsors</div>
+            <div className="year-titles">Previous Sponsors</div>
             <div className="sponsor-logo-grid">
               {/* Current Sponsors Links */}
               <a href="https://www.admarebio.com/en/" target="_blank" rel="noopener noreferrer">
@@ -57,16 +57,9 @@ export default class HomeSponsors extends React.Component {
               <a href="https://www.alliancecan.ca/en" target="_blank" rel="noopener noreferrer">
                 <PreviousSponsor logo="digital_research_alliance.png" name="Alliance Canada" />
               </a>
-              
-              {/* ... Add more CurrentSponsor components as needed ... */}
-            </div>
-          </div>
 
-          <div className="previous-sponsors-section">
-            <div className="year-titles">Previous Sponsors</div>
-            <div className="sponsor-logo-grid">
-              {/* Previous Sponsors Links */}
-          
+
+              {/* previous previous sponsors */}
               <a href="https://www.pfizer.com" target="_blank" rel="noopener noreferrer">
                 <CurrentSponsor logo="pfizer.png" name="Pfizer" />
               </a>
@@ -74,9 +67,26 @@ export default class HomeSponsors extends React.Component {
                 <PreviousSponsor logo="medtech_transparent.png" name="Medical Technology Talent Accelerator" />
               </a>
               
-              {/* ... Add more PreviousSponsor components as needed ... */}
+              {/* ... Add more CurrentSponsor components as needed ... */}
             </div>
           </div>
+
+          {/*<div className="previous-sponsors-section">
+            <div className="year-titles">Previous Sponsors</div>
+            <div className="sponsor-logo-grid">
+              {/* Previous Sponsors Links */}
+          
+             {/* <a href="https://www.pfizer.com" target="_blank" rel="noopener noreferrer">
+                <CurrentSponsor logo="pfizer.png" name="Pfizer" />
+              </a>
+              <a href="https://www.talent-accelerator.com/medical-technology-talent-accelerator/home" target="_blank" rel="noopener noreferrer">
+                <PreviousSponsor logo="medtech_transparent.png" name="Medical Technology Talent Accelerator" />
+              </a>
+              
+              {/* ... Add more PreviousSponsor components as needed ... */}
+          {/*  </div>
+          </div>*/}
+          
         </div>
       </div>
     );

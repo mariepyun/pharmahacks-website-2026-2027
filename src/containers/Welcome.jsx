@@ -25,12 +25,12 @@ export default class Welcome extends React.Component {
                 </div>
                 
                 <div className="w-title-section">
-                    <img src="./images/welcome/pharmanew.png" alt="Pharmahacks 2026" className="w-title-text" />
+                    <img src="./images/welcome/pharmanew.png" alt="Pharmahacks 2027" className="w-title-text" />
                     
                     {/* Hackathon Date */}
                     <div className="thematic-text">
                         <span role="img" aria-label="calendar">📅</span>
-                        {" "}March 21-22, 2026{" "}
+                        {" "}March TBD, 2027{" "}
                         <span role="img" aria-label="calendar">📅</span>
                     </div>
 
